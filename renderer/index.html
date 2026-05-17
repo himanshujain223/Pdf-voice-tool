@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Voice Explainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel hero">
+      <p class="eyebrow">Electron + Gemini</p>
+      <h1>PDF Voice Explainer</h1>
+      <p class="intro">
+        Upload a PDF, generate a simple explanation, and play it back as narrated speech.
+      </p>
+
+      <label class="upload">
+        <span>Select PDF</span>
+        <input type="file" id="pdfFile" accept="application/pdf">
+      </label>
+
+      <div class="actions">
+        <button id="processBtn">Generate Explanation</button>
+        <button id="speakBtn" disabled>Play Voice</button>
+        <button id="stopBtn" class="ghost">Stop</button>
+      </div>
+
+      <div id="status" class="status" data-tone="neutral">Choose a PDF to begin.</div>
+      <div id="details" class="details"></div>
+    </section>
+
+    <section class="panel output-panel">
+      <div class="output-header">
+        <h2>Generated Script</h2>
+        <p>Editable before playback</p>
+      </div>
+      <textarea id="output" placeholder="Your explanation will appear here..."></textarea>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

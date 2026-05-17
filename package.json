@@ -1,0 +1,17 @@
+{
+  "name": "pdf-voice-tool",
+  "version": "1.0.0",
+  "description": "PDF to Voice Explainer using Gemini AI",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.5.0",
+    "electron": "^35.1.5",
+    "pdf-parse": "^1.1.1"
+  }
+}
